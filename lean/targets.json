@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232055-65C9-UniformLinearBoundOnDivisorCountsAtPositiveShifts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f607d15fc4e4eb40cf49d33d506a9963311f58876d7b11f905ef48affd2a6ca8",
+      "source": {
+        "revision": "6c0f73e96d489ffbc03cbcadf209a7eeda898fbe",
+        "path": "README.md",
+        "sha256": "27d3e3905d8a0990cb6eb3e5e1f676a8dcedae343b3507c53d426ff0bb9bd986",
+        "authors": [
+          "Paul Erdős",
+          "Straus"
+        ],
+        "locator": "Page 203, Problem 4.33.2, Part II, inequality (2), the follow-up question on the total number of divisors.",
+        "prior_credit": "Erdős and Straus posed the question at the 1974 Balkan Mathematical Congress. Lau later established a fixed-power upper bound for the total divisor count. Tao and Teräväinen resolved the preceding question on distinct prime divisors, Erdős Problem 248."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a single absolute constant $C>0$ such that infinitely many positive integers $n$ satisfy the following inequality for every integer $k\\ge 1$?\n\n$$\\tau(n+k)\\le Ck$$",
+          "title": "A uniform linear bound for divisor counts at positive shifts",
+          "value": "A formal statement fixes the scope of the linear bound. One constant must work for infinitely many starting integers and every positive shift, counting all positive divisors."
+        },
+        "zh": {
+          "statement": "是否存在一个绝对常数 $C>0$，使得有无穷多个正整数 $n$，对其中每一个 $n$ 和每个整数 $k\\ge 1$，下列不等式都成立？\n\n$$\\tau(n+k)\\le Ck$$",
+          "title": "正向移位后正约数个数的统一线性上界",
+          "value": "形式化陈述明确了线性上界的适用范围。必须由同一个常数控制无穷多个起始整数的每个正向移位，并统计所得整数的全部正约数。"
+        }
+      }
+    }
+  }
 }
